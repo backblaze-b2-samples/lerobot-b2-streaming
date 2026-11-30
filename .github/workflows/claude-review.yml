@@ -20,6 +20,7 @@ jobs:
           node-version: "22.13"
 
       - name: Set up pnpm
+        # Switch back to pnpm/action-setup once its publisher is verified on the Marketplace.
         run: npm install --global pnpm@11.20.0
 
       - name: Install workspace dependencies
